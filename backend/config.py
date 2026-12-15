@@ -33,8 +33,8 @@ class Settings:
         "http://127.0.0.1:3000",      # Local IP
         "http://127.0.0.1:8080",      # Alternative local IP
         "https://vanshdeshwal.github.io",  # Your specific GitHub Pages URL
-        "https://playground.vanshdeshwal.dev",  # Your custom domain
-        "https://vanshdeshwal.dev",   # Root domain (if needed)
+        "https://playground.deshwal.fyi",  # Your custom domain
+        "https://portfolio.deshwal.fyi",   # Root domain (if needed)
         "*"  # Allow all origins for development (remove in production)
     ]
     CORS_CREDENTIALS = True
