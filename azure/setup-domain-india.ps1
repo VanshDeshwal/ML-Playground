@@ -1,6 +1,6 @@
 # Domain Setup for Central India Deployment
 param(
-    [string]$Domain = "playground.vanshdeshwal.dev",
+    [string]$Domain = "playground.deshwal.fyi",
     [string]$ResourceGroup = "ml-playground-india",
     [string]$AppName = "ml-playground-frontend-india"
 )
